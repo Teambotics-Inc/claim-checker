@@ -1,6 +1,6 @@
 # Synthetic Acme: was the January permit count 48?
 
-**Fictional demonstration, not a desk finding or approved audit.** Read the [machine ledger](ledger.json), [StoryTeller view](index.html) or [Next Questions](next-questions.md). Method 1.1; the machine ledger’s zero commit is a synthetic placeholder only. Record 2, assessed December 7, 2026. Its hash uses the UTF-8 sorted-key compact JSON representation of all fields except the hash itself.
+**Fictional demonstration, not a desk finding or approved audit.** Read the [machine ledger](ledger.json), [simple view](index.html) (static HTML; a StoryTeller build is planned) or [Next Questions](next-questions.md). Method 1.1; the machine ledger’s zero commit is a synthetic placeholder only. Record 2, assessed December 7, 2026. Its hash uses the UTF-8 sorted-key compact JSON representation of all fields except the hash itself.
 
 - **C1, verbatim:** “Acme received 48 permits in January 2026.” Fictional Acme, February 1, 2026, release paragraph 2 (E1).
 - **Evidence:** E2 and E3 reproduce E1; all three count as one claimant group. The independently produced January register (E4) records 32. Acme’s dated correction (E5) also records 32 but is not an independent group.

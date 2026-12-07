@@ -1,8 +1,11 @@
 # Changelog
 
-## After 1.1 — documentation clarification
+## 1.1.1 — 2026-12-07
 
-- Added a non-public first-contact address and clarified responsibility for independent audits. The disclosed single-independent-source rule is unchanged.
+- Single-source rule: one directly inspected, legitimate independent source may suffice when it directly supports the claim; reliance on one source must be disclosed on the audit's face. A citation or repeated copy alone does not establish independence. This corrects the earlier changelog description of the rule.
+- Added a non-public first-contact address and clarified responsibility for independent audits.
+- Desk intake forms no longer invite claims about private individuals.
+- Aligned the README, Watchlist, Output Contract and example provenance.
 
 ## 1.1 — 2026-12-07
 
