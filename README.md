@@ -41,7 +41,7 @@ Proof and storytelling are different jobs. The ledger is the proof; the StoryTel
 
 ## Worked example
 
-Start with the [synthetic audit](examples/synthetic-acme/ledger.md), its [StoryTeller view](examples/synthetic-acme/index.html) and [Next Questions](examples/synthetic-acme/next-questions.md). No real subject or finding is represented. The [ledger template](templates/ledger.md), [JSON schema](schema/ledger.schema.json), [eval fixtures](evals/README.md) and [limits](docs/LIMITATIONS.md) are in this repository.
+Start with the [synthetic audit](examples/synthetic-acme/ledger.md), its [simple view](examples/synthetic-acme/index.html) (static HTML; a StoryTeller build is planned) and [Next Questions](examples/synthetic-acme/next-questions.md). No real subject or finding is represented. The [ledger template](templates/ledger.md), [JSON schema](schema/ledger.schema.json), [eval fixtures](evals/README.md) and [limits](docs/LIMITATIONS.md) are in this repository.
 
 ## You do not need to know Git to contribute
 
@@ -58,7 +58,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [FEEDBACK.md](FEEDBACK.md). The devel
 
 ## The method
 
-The Standard, the audit battery, and the evidence rules live in [`docs/`](docs/), along with the [journalism direction](docs/JOURNALISM-DIRECTION.md) and the [output contract](docs/OUTPUT-CONTRACT.md). Who runs the desk, who holds editorial control, and how the desk is funded: [`docs/FUNDING-AND-ORGANISATION.md`](docs/FUNDING-AND-ORGANISATION.md). The system's analytical spine descends from Moat Observer, an auditable competitive-intelligence research agent: same evidence store, same contradiction engine, same refusal to manufacture precision — aimed at claims instead of moats.
+The Standard, the audit battery, and the evidence rules live in [`docs/`](docs/), along with the [journalism direction](docs/JOURNALISM-DIRECTION.md) and the [output contract](docs/OUTPUT-CONTRACT.md). Who runs the desk, who holds editorial control, and how the desk is funded: [`docs/FUNDING-AND-ORGANISATION.md`](docs/FUNDING-AND-ORGANISATION.md).
 
 ## Status
 

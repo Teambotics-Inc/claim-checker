@@ -11,7 +11,7 @@ body:
     id: subject
     attributes:
       label: Subject
-      description: A company, organisation, fund, public figure, or individual making public claims.
+      description: A company, organisation, fund, public body, or public figure making public claims. Not a private individual.
     validations:
       required: true
   - type: textarea

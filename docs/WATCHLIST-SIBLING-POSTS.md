@@ -1,6 +1,6 @@
 # Feature: Watchlist + Sibling Posts
 
-*Proposed by Nik, 2026-10-22. Status: spec, not yet built. Dogfood instance already running by hand: the Boardy weekly tracker.*
+*Proposed by Nik, 2026-10-22. Status: spec, not yet built. Dogfood instance already running by hand: a weekly tracker of one subject.*
 
 ## The idea in one line
 
@@ -48,7 +48,7 @@ A reader who finds the hype finds the sibling one link away. A reader who finds 
 
 ## Dogfood
 
-The Boardy weekly tracker (baseline frozen Oct 20–21, 2026; first scheduled run Oct 28, 2026) is this feature run by hand: weekly captures of boardy.ai counters, LinkedIn claims, Reddit sentiment and press, diffed against baseline with a one-line verdict. Claim Checker's build generalises it: any tracked entity, the same loop, sibling posts as the published output instead of a chat report.
+A hand-run weekly tracker (baseline frozen Oct 20–21, 2026; first scheduled run Oct 28, 2026) is this feature run by hand: weekly captures of a subject's site counters, public posts, community sentiment and press, diffed against baseline with a one-line verdict. Claim Checker's build generalises it: any tracked entity, the same loop, sibling posts as the published output instead of a chat report.
 
 ## Out of scope for v1
 
