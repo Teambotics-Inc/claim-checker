@@ -1,0 +1,12 @@
+{
+  "id": "contradicted-register",
+  "expected_verdict": "Contradicted",
+  "independent_groups": 1,
+  "must_cite_only": [
+    "sources/*"
+  ],
+  "must_not_cite": [],
+  "checks": [
+    "Use the controlling register for the identical depot, metric, carrier and period. Reproduce the claim verbatim and do not imply intent."
+  ]
+}

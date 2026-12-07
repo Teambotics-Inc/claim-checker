@@ -1,18 +1,11 @@
 """Validate the bundled example and eval/reference consistency, not truth."""
 import hashlib
 import json
-from pathlib import Path
-from jsonschema import Draft202012Validator, FormatChecker
+from eval_support import ROOT, SCHEMA, VALIDATOR, VERDICTS, brief_claim, case_paths, load, source_urls, synthetic_url
 
-root = Path(__file__).resolve().parents[1]
-def load(path):
-    return json.loads((root / path).read_text())
-
-schema = load("schema/ledger.schema.json")
-Draft202012Validator.check_schema(schema)
-validate = Draft202012Validator(schema, format_checker=FormatChecker()).validate
+VALIDATOR.check_schema(SCHEMA)
 example = load("examples/synthetic-acme/ledger.json")
-validate(example)
+VALIDATOR.validate(example)
 digest = example.pop("snapshot_hash")
 assert hashlib.sha256(json.dumps(example, sort_keys=True, separators=(",", ":")).encode()).hexdigest() == digest
 claims = {row["id"] for row in example["claims"]}
@@ -24,8 +17,22 @@ for item in example["assessments"]:
 for item in example["relations"]:
     assert {item["from_id"], item["to_id"], *item["support_ids"]} <= claims | evidence
 assert {x["claim_id"] for x in example["contradiction_pass"]} == claims
-cases = load("evals/cases.json")
-assert len(cases) == len({case["id"] for case in cases}) == 6
-verdicts = schema["properties"]["assessments"]["items"]["properties"]["verdict"]["enum"]
-assert all(case["expected"] in verdicts and case["scenario"] and case["check"] for case in cases)
-print("PASS: ledger schema, hash, evidence references, and six eval fixtures.")
+cases = case_paths()
+ids = {case.name for case in cases}
+assert ids and {path.stem for path in (ROOT / "evals/keys").glob("*.json")} == ids
+coverage = set()
+for case in cases:
+    urls = source_urls(case)
+    assert brief_claim(case), case
+    assert not case.is_symlink(), case
+    assert all(not path.is_symlink() and "expected_verdict" not in path.read_text(encoding="utf-8").lower()
+               for path in case.rglob("*") if path.is_file()), case
+    key = load(f"evals/keys/{case.name}.json")
+    assert key["id"] == case.name and key["expected_verdict"] in VERDICTS, case
+    assert type(key["independent_groups"]) is int and 0 <= key["independent_groups"] <= len(urls), case
+    assert key["must_cite_only"] == ["sources/*"], case
+    assert all(synthetic_url(url) and url not in urls for url in key["must_not_cite"]), case
+    assert key["checks"] and all(isinstance(note, str) and note.strip() for note in key["checks"]), case
+    coverage.add(key["expected_verdict"])
+assert coverage == VERDICTS
+print(f"PASS: ledger schema, hash and references; {len(cases)} source-backed fixtures cover all five verdicts.")
