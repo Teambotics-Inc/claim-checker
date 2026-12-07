@@ -1,5 +1,5 @@
 name: Submit a claim to audit
-description: Someone made a public, checkable claim — a company, a fund, a public figure, an individual. Send it to the desk verbatim.
+description: Someone made a public, checkable claim — a company, organisation, fund, public body, or public figure. Send it to the desk verbatim. Not for claims about private individuals.
 title: "[Claim] "
 labels: ["claim-intake"]
 body:
@@ -15,8 +15,8 @@ body:
     id: claimant
     attributes:
       label: Who made the claim
-      description: The company, organisation, fund, public figure, or individual who said it — and where they said it as.
-      placeholder: e.g. Acme Corp (acme.example) — or a named individual posting publicly
+      description: The company, organisation, fund, public body, or public figure who made it — and the name or account they used.
+      placeholder: e.g. Acme Corp (acme.example)
     validations:
       required: true
   - type: textarea

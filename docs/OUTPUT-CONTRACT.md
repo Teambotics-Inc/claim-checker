@@ -1,6 +1,7 @@
-# Output Contract v0.1 — evidence invariant, presentation adaptive
+# Output Contract — evidence invariant, presentation adaptive
 
 **Date:** 2026-10-27  
+**Version:** 1.1 (aligned with ledger schema 1.1; first drafted as v0.1 on 2026-10-27)
 **Status:** Governing contract for desk-published outputs as of the public launch, 2026-11-13 (originally proposed 2026-10-27; see the launch note below)  
 **Owner:** Claim Checker (canonical evidence and editorial rules)  
 **Consumer:** StoryTeller adapter and future output clients  

@@ -1,6 +1,6 @@
 # The Claim Checker Standard
 
-**Version 1.1 — 2026-12-07.** See the [changelog](../CHANGELOG.md). Version 1.0 was first published on 2026-11-13. This edition incorporates the ethics amendments of 2026-11-13: the pre-publication right of reply, the harm & proportionality test, the AI-provenance block, and the corrections contract. Later amendments are recorded as dated notes and advance the version number; an audit cites the version it was run under.
+**Version 1.1.1 — 2026-12-07.** See the [changelog](../CHANGELOG.md). Version 1.0 was first published on 2026-11-13. This edition incorporates the ethics amendments of 2026-11-13: the pre-publication right of reply, the harm & proportionality test, the AI-provenance block, and the corrections contract. Later amendments are recorded as dated notes and advance the version number; an audit cites the version it was run under.
 
 ## Mission
 
@@ -50,7 +50,7 @@ Only if the subject operates an agent, ask it to explain the operator’s privac
 ## Evidence rules
 
 - Claims are captured **verbatim**, with source, date, and URL or archive reference, before analysis begins.
-- **Primary sources are preferred.** Where a finding rests on a secondary source, the evidence record states why the primary was not used. A key element of a verdict should rest on more than one independent source wherever the record allows; where it rests on one, one directly inspected, legitimate independent source may suffice when it directly supports the claim. State that only one independent source was used and explain why it suffices. A citation or repeated copy alone does not establish independence. Source type is not independence: record primary, secondary or derivative separately from common origin and financial or editorial interests.
+- **Primary sources are preferred.** Where a finding rests on a secondary source, the evidence record states why the primary was not used. A key element of a verdict should rest on more than one independent source wherever the record allows. Where it rests on one, one directly inspected, legitimate independent source may suffice when it directly supports the claim; disclose on the audit's face that only one independent source was used, and explain why it suffices. A citation or repeated copy alone does not establish independence. Source type is not independence: record primary, secondary or derivative separately from common origin and financial or editorial interests.
 - **Source interests are disclosed in the evidence record.** For every material source — not only testimonials — record who produced it and any relevant interest they hold in the claim (employment, investment, rivalry, payment, personal dispute). A source with an interest is not disqualified; an undisclosed interest is a defect in the record.
 - Facts, inferences, scenarios, and unknowns are distinct record types. An inference is labelled an inference everywhere it travels.
 - Every material thesis gets a **contradiction pass**: a deliberate search for evidence against it. Define in advance what would count against it. Log the queries, evidence sought, sources with different incentives where available, date and null or contrary results. Explain gaps rather than inventing a minimum count.
