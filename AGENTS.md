@@ -7,7 +7,7 @@ A claim can be made by anyone — a company, a fund, a government body, a public
 The method is [`docs/STANDARD.md`](docs/STANDARD.md). It governs everything below; where this file and the Standard differ, the Standard wins. The output rules are in [`docs/OUTPUT-CONTRACT.md`](docs/OUTPUT-CONTRACT.md). Who publishes this method, and who answers for it, is in [`docs/FUNDING-AND-ORGANISATION.md`](docs/FUNDING-AND-ORGANISATION.md).
 
 Choose the applicable output label:
-- **Independent:** “This audit was generated using the Claim Checker method. It is not a finding by TeamBotics or the Claim Checker desk.”
+- **Independent:** “This audit was generated using the Claim Checker method. It is not a finding by TeamBotics or the Claim Checker desk. Its operator and publisher are responsible for checking the findings and deciding what to publish.”
 - **Desk-published:** “Published by the Claim Checker desk under the editorial approval of [name].” Use only with recorded approval; label unpublished desk work draft.
 - **Synthetic:** Explicitly label the artifact fictional and not a desk finding.
 

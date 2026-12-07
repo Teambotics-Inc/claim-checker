@@ -15,7 +15,7 @@ Use the issue forms — they ask exactly what an audit needs:
 
 ## Public submissions only
 
-[GitHub issue forms](https://github.com/Teambotics-Inc/claim-checker/issues/new/choose) require a GitHub account and are publicly visible. Do not post confidential material, private evidence, contact details, or identifying details about private individuals. Do not use these forms for claims about private individuals. No confidential or anonymous desk intake is currently offered. Do not post identifying information to ask for anonymity.
+[GitHub issue forms](https://github.com/Teambotics-Inc/claim-checker/issues/new/choose) require a GitHub account and are publicly visible. Do not post confidential material, private evidence, contact details, or identifying details about private individuals. Do not use these forms for claims about private individuals. For a non-public first contact, email [hello@teambotics.app](mailto:hello@teambotics.app?subject=Claim%20Checker) with a short, non-sensitive summary. Do not send confidential files or identifying details in the first message. Ask about a safer way to share them. Ordinary email is not a secure or anonymous tip line; emailing the desk does not make an independent audit a TeamBotics publication.
 
 For tooling changes, cite the method or schema issue the pull request serves. For a first contribution, see the [ledger schema](schema/ledger.schema.json) and [eval fixtures](evals/README.md).
 

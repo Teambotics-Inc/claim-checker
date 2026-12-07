@@ -52,6 +52,8 @@ Most contributions here are not code. They are claims, evidence, corrections, an
 - **Suggest a subject** — nominate the next audit.
 - **Challenge an audit** — every published audit links a correction form pre-filled with its ID. Corrections are appended as a dated errata log; audits are never silently edited.
 
+For non-public first contact, email [hello@teambotics.app](mailto:hello@teambotics.app?subject=Claim%20Checker) with a non-sensitive summary. Ordinary email is not a secure or anonymous tip line.
+
 See [CONTRIBUTING.md](CONTRIBUTING.md) and [FEEDBACK.md](FEEDBACK.md). The developer path is in there too — it just comes second, on purpose.
 
 ## The method
@@ -60,4 +62,4 @@ The Standard, the audit battery, and the evidence rules live in [`docs/`](docs/)
 
 ## Status
 
-Claim Checker is free to use and free to challenge, permanently. Audits produced with this method by anyone other than the desk are those producers' own work: check the AI-provenance block on any audit to see which agent produced it, which method version it used, and which human reviewed it.
+Claim Checker is free to use and free to challenge, permanently. TeamBotics publishes the method, not the findings of independent users. The people or organisations running, verifying and publishing an independent audit are responsible for their own work and publication decisions. Using the method or contacting TeamBotics does not constitute TeamBotics review or endorsement. The desk is accountable for its own publications.

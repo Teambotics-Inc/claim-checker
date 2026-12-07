@@ -1,5 +1,9 @@
 # Changelog
 
+## After 1.1 — documentation clarification
+
+- Added a non-public first-contact address and clarified responsibility for independent audits. The disclosed single-independent-source rule is unchanged.
+
 ## 1.1 — 2026-12-07
 
 - Added private quick checks, explicit full-audit states and human publication gates.

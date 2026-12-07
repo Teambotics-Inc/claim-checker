@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        This is public and tied to your GitHub account. Do not include sensitive evidence or identifying details about private individuals. No confidential desk intake is available.
+        This is public and tied to your GitHub account. Do not include sensitive evidence or identifying details about private individuals. For a non-public first contact, email hello@teambotics.app with a non-sensitive summary only.
   - type: input
     id: subject
     attributes:
