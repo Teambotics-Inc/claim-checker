@@ -5,8 +5,8 @@ Claim Checker audits other people's claims. The fastest way to keep us honest is
 ## The loop
 
 1. **An audit is published** with its evidence, verdicts, and limits stated on its face — and, before publication, its subject was given the verbatim claims and draft verdicts and a **14-day window** to respond (see the Standard's *Before publication: right of reply*). The response, or the fact of non-response, is part of the audit.
-2. **Anyone can challenge it** — through the "Challenge an audit" form linked from the audit itself, pre-filled with the audit ID, or by email. No account, no Git, no special format beyond saying which claim and what's wrong.
-3. **Challenges are triaged in public.** Each becomes an issue. We respond with one of three outcomes: the audit stands (with the reasoning shown), the audit is amended (erratum appended, dated, with the challenger credited unless they ask otherwise), or the audit is withdrawn (a tombstone note stays — withdrawn audits are part of the record too).
+2. **Anyone can challenge it** — through the "Challenge an audit" form linked from the audit itself, pre-filled with the audit ID, or through the [public issue picker](https://github.com/Teambotics-Inc/claim-checker/issues/new/choose). A GitHub account is required. Do not post sensitive evidence or identifying details about private individuals. No confidential desk channel is currently offered.
+3. **Challenges are triaged in public.** Each becomes an issue. We respond with one of three outcomes: the audit stands (with the reasoning shown), the audit is amended (erratum appended, dated, with the challenger credited only with permission), or the audit is withdrawn (a tombstone note stays — withdrawn audits are part of the record too).
 4. **Nothing is silently edited.** The original text stays reachable; changes are a visible, dated layer on top of it. If we ever have to choose between looking consistent and being correct, we choose correct — and show the seam.
 
 ## Timeframes we commit to
@@ -27,12 +27,12 @@ Ask for escalation. A challenge that the desk has decided can be reviewed by a *
 
 - A receipt: your submission exists as a tracked issue with an ID.
 - A verdict on your challenge, with reasoning, not a form letter — within the timeframes above.
-- Credit for corrections that change a published audit (or anonymity, if you prefer).
+- Credit for corrections that change a published audit if you opt in; declining credit does not conceal your GitHub account.
 - Honesty about limits: if we can't check something, we say so, in those words.
 
 ## What this is not
 
-Feedback here is not a suggestion box that disappears into a roadmap. It is the correction mechanism of a public evidence standard — the same mechanism we ask the subjects we audit to provide for their users, and which Claim Checker exists, in part, because one company didn't.
+Feedback here is not a suggestion box that disappears into a roadmap. It is the correction mechanism of a public evidence standard — the same mechanism we ask the subjects we audit to provide for their users.
 
 ## Suggesting what to audit next
 

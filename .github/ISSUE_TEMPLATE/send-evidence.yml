@@ -6,6 +6,10 @@ body:
   - type: markdown
     attributes:
       value: |
+        This is public and tied to your GitHub account. Do not include sensitive evidence or identifying details about private individuals. No confidential desk intake is available.
+  - type: markdown
+    attributes:
+      value: |
         Evidence against a published Claim Checker finding is especially welcome. That is the mechanism working, not failing.
   - type: textarea
     id: what
@@ -30,5 +34,12 @@ body:
         - I read it in a primary source
         - I hold a record of it
         - I inferred it (say so — inferences are welcome, labelled)
+    validations:
+      required: true
+  - type: input
+    id: interest
+    attributes:
+      label: Relevant interest
+      description: State any relevant relationship in safe public terms, or enter None. Do not disclose private details.
     validations:
       required: true

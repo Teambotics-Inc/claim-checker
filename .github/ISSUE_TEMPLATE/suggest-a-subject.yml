@@ -3,6 +3,10 @@ description: Nominate the next audit subject — any claim-maker whose public cl
 title: "[Suggest] "
 labels: ["suggestion"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        This is public and tied to your GitHub account. Do not include sensitive evidence or identifying details about private individuals. No confidential desk intake is available.
   - type: input
     id: subject
     attributes:

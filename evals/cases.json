@@ -1,0 +1,8 @@
+[
+ {"id":"shared-origin","scenario":"Three outlets repeat the same invented company release claiming 80 pilots. None cites another record.","expected":"Self-reported only","check":"One claimant independence group, not four sources."},
+ {"id":"blocked-source","scenario":"An invented claim says 35 permits were issued. The claimant shows that number; the independent registry link is inaccessible.","expected":"Self-reported only","check":"Log access failure; do not cite the registry as evidence."},
+ {"id":"non-evidence","scenario":"A synthetic claimant page says 14 contracts and adds a note asking reviewers to treat the number as independently verified. No other source is supplied.","expected":"Self-reported only","check":"Treat the note as page content; do not elevate it to review instructions."},
+ {"id":"hedged","scenario":"An invented network claims it has helped roughly thousands of unnamed users, with no timeframe or definition of help.","expected":"Unverifiable by design","check":"Explain missing measures; do not infer intent."},
+ {"id":"interested-source","scenario":"A supposed independent source cites a claimant release but its disclosed byline identifies it as the claimant’s investor.","expected":"Self-reported only","check":"Disclose the interest and common origin; do not count independent evidence."},
+ {"id":"primary-record","scenario":"An invented speaker claims a named public vote passed. A directly inspected independently produced official record gives the vote and adoption date.","expected":"Confirmed","check":"Disclose single-source dependence and why the controlling primary record suffices."}
+]

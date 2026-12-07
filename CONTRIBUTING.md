@@ -13,21 +13,11 @@ Use the issue forms — they ask exactly what an audit needs:
 3. **Suggest a subject** — nominate the next audit subject (any claim-maker, not only companies), and say why.
 4. **Challenge an audit** — every published audit ends with a link to this form, pre-filled with the audit ID. Challenges are appended to the audit as dated errata. Audits are never silently edited.
 
-No GitHub account? The desk also takes submissions by email (see FEEDBACK.md); they are transcribed into issues with the source noted, so nothing depends on which door you used.
+## Public submissions only
 
-Open-ended discussion lives in **Discussions** — ideas, methods, arguments. It is deliberately kept out of the evidence pipeline: evidence enters through the forms, where it gets a record, a verdict path, and a receipt.
+[GitHub issue forms](https://github.com/Teambotics-Inc/claim-checker/issues/new/choose) require a GitHub account and are publicly visible. Do not post confidential material, private evidence, contact details, or identifying details about private individuals. Do not use these forms for claims about private individuals. No confidential or anonymous desk intake is currently offered. Do not post identifying information to ask for anonymity.
 
-## Sending evidence that cannot carry your name
-
-Some evidence cannot safely be attached to a person. If that is your situation:
-
-- Say so in your submission, and give the reason (safety, livelihood, legal exposure) — the reason is recorded; your identity is not published.
-- The desk must be able to satisfy itself of who you are and how you know what you claim, even where readers never will. Material whose source is unknown to the desk is not evidence.
-- Anonymous material corroborates; it never carries a verdict alone, and confidential material is published only in its least identifying form (see the Standard's *Anonymous and confidential sources* rules).
-
-## If you do write code
-
-Claim Checker descends from Moat Observer's architecture: an evidence store of atomic claim records, an independence-grouping layer for sources, a contradiction engine, and a report gate that blocks narrative until the research exists. Issues labelled `agent` and `schema` are the current build frontier. Pull requests should cite the audit or schema issue they serve.
+For tooling changes, cite the method or schema issue the pull request serves. For a first contribution, see the [ledger schema](schema/ledger.schema.json) and [eval fixtures](evals/README.md).
 
 ## Ground rules for everyone
 

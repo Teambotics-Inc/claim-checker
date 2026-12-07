@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Read before posting (public submissions only)
+    url: https://github.com/Teambotics-Inc/claim-checker/blob/main/CONTRIBUTING.md#public-submissions-only
+    about: Do not post confidential evidence or identifying details about private individuals.

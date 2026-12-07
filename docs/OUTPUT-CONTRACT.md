@@ -20,9 +20,9 @@ Two independent dimensions:
 
 No role-based gate, automated sophistication profiling, or hidden professional-only source set.
 
-## Canonical input (proposal, not an existing file format)
+## Canonical input: ledger snapshot v1.1
 
-The output engine consumes a **versioned, read-only snapshot or reference** to Claim Checker's research record. These conceptual fields must map onto the existing audit ledger rather than replace it without review:
+The output engine consumes a **versioned, read-only snapshot or reference** to Claim Checker's research record. The [ledger schema](../schema/ledger.schema.json) defines a concrete exchange format; the [human template](../templates/ledger.md) mirrors it. A production renderer adapter remains a separate implementation:
 
 | Field | Required meaning |
 | --- | --- |

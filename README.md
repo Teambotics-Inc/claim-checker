@@ -4,13 +4,15 @@
 
 Claims get published every day — user counts, money "introduced," revenue run-rates, partnership announcements, fundraising stories — by companies, funds, public figures, and individuals. Almost nobody checks them. Claim Checker is a method, and the agent instructions that run it, for checking a public claim against what the record actually supports.
 
-## Use it: point your agent at this repo
+## Quick start
 
-You do not send claims to a desk and wait. **You run it yourself:**
+Paste this into your agent:
 
-1. Give any capable AI agent this repository and a claim to check — *"Follow `AGENTS.md` in this repo and check this claim: …"*
-2. Your agent reads the method in [`docs/STANDARD.md`](docs/STANDARD.md), captures the claim verbatim, researches it against the public record, runs the eight-test battery and a contradiction pass, and hands you back an audit with citations.
-3. Every verdict carries its sources, so you can open them and judge for yourself. The output is produced by *your* agent; the human who publishes it answers for it. That is the design, not a caveat — see the AI-provenance rule in the Standard.
+> Read AGENTS.md and docs/STANDARD.md at https://github.com/Teambotics-Inc/claim-checker. Check this exact public claim: “[claim]”. It was published at [URL] on [date, if known]. Run a quick check for private use. Return the verdict, evidence, counterevidence and limits in the ledger template. Do not contact anyone or publish.
+
+**Quick check** is private triage, not a full audit. For a publishable **full audit**, ask for the full workflow and arrange independent review and documented editorial approval. See [workflow](docs/WORKFLOW.md).
+
+Capture verbatim → group evidence by origin → look for counterevidence → assign verdicts → for publication only, complete independent review, right of reply, harm review and approval.
 
 ## What an audit looks like
 
@@ -37,18 +39,13 @@ Every audit closes with **Next Questions** — the generating agent's ranked lis
 
 Proof and storytelling are different jobs. The ledger is the proof; the StoryTeller story is its navigable presentation. If you have **Gemini Notebook (NotebookLM)**, your agent can also assemble an optional **Notebook pack** from the audit — the ledger, the story record, a timeline document, and the audit's key source links — from which Notebook generates short video or audio explainers and answers cited questions about the pack in chat. It's how you grasp the story in minutes and get ideas for telling it; anyone who wants to challenge the story still digs in the ledger, where the citations live. Notebook output is never evidence, the method never depends on it, and the offer happens once, at hand-back. Spec: [`docs/NOTEBOOK-PACK.md`](docs/NOTEBOOK-PACK.md).
 
-## Case studies (launch dogfoods)
+## Worked example
 
-Worked examples of the method, run by TeamBotics with its own agents, each delivered as an audit ledger plus its StoryTeller presentation:
-
-- **Paradox (Front Door)** — a large-scale audit of public claims made by employers about their application front doors, tested against what the record supported. *[Forthcoming at launch]*
-- **Ground News** — an audit of a news-aggregation company's claims about its own scale, funding, and rating methodology — including where its own pages contradict its methodology page. *[Forthcoming at launch]*
-
-Case studies are examples of the product in use. They are not findings your agent inherits; it runs its own check.
+Start with the [synthetic audit](examples/synthetic-acme/ledger.md), its [StoryTeller view](examples/synthetic-acme/index.html) and [Next Questions](examples/synthetic-acme/next-questions.md). No real subject or finding is represented. The [ledger template](templates/ledger.md), [JSON schema](schema/ledger.schema.json), [eval fixtures](evals/README.md) and [limits](docs/LIMITATIONS.md) are in this repository.
 
 ## You do not need to know Git to contribute
 
-Most contributions here are not code. They are claims, evidence, corrections, and questions — and they arrive through the issue forms:
+Most contributions here are not code. They are claims, evidence, corrections, and questions — and public material can be submitted through the [public issue forms](https://github.com/Teambotics-Inc/claim-checker/issues/new/choose). Do not post confidential evidence or identifying details about private people:
 
 - **Submit a claim to audit** — someone said a number, in public. Send it.
 - **Send evidence or a correction** — including evidence against our own findings. Especially that.

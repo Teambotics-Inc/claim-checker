@@ -6,6 +6,10 @@ body:
   - type: markdown
     attributes:
       value: |
+        This is public and tied to your GitHub account. Do not include sensitive evidence or identifying details about private individuals. No confidential desk intake is available.
+  - type: markdown
+    attributes:
+      value: |
         Thanks for sending a claim. Two rules make audits possible: quote the claim **verbatim** (paraphrase is where claims go to become unfalsifiable), and tell us exactly where it appeared.
   - type: input
     id: claimant

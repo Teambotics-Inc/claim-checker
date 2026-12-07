@@ -1,0 +1,523 @@
+{
+  "type": "object",
+  "properties": {
+    "investigation_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "record_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "snapshot_hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "subject": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "time_window": {
+      "type": "string",
+      "minLength": 1
+    },
+    "captured_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "assessed_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "tier": {
+      "enum": [
+        "quick",
+        "full"
+      ]
+    },
+    "synthetic": {
+      "type": "boolean"
+    },
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "method_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "method_commit": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{40}$"
+        },
+        "producer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "method_version",
+        "method_commit",
+        "producer",
+        "label"
+      ],
+      "additionalProperties": false
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "claimant": {
+            "type": "string",
+            "minLength": 1
+          },
+          "published_at": {
+            "type": "string",
+            "format": "date"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "archive_url": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "text",
+          "claimant",
+          "published_at",
+          "url",
+          "archive_url"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "date_read": {
+            "type": "string",
+            "format": "date"
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_type": {
+            "enum": [
+              "primary",
+              "secondary",
+              "derivative"
+            ]
+          },
+          "independence_group": {
+            "type": "string",
+            "minLength": 1
+          },
+          "interest": {
+            "type": "string",
+            "minLength": 1
+          },
+          "access_limits": {
+            "type": "string",
+            "minLength": 1
+          },
+          "support": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "url",
+          "date_read",
+          "locator",
+          "source_type",
+          "independence_group",
+          "interest",
+          "access_limits",
+          "support"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "assessments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "claim_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "verdict": {
+            "enum": [
+              "Confirmed",
+              "Partially corroborated",
+              "Self-reported only",
+              "Unverifiable by design",
+              "Contradicted",
+              null
+            ]
+          },
+          "rationale": {
+            "type": "string",
+            "minLength": 1
+          },
+          "supporting_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0
+          },
+          "contrary_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0
+          },
+          "open_questions": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0
+          }
+        },
+        "required": [
+          "claim_id",
+          "verdict",
+          "rationale",
+          "supporting_ids",
+          "contrary_ids",
+          "open_questions"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "battery": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "test": {
+            "type": "string",
+            "minLength": 1
+          },
+          "result": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "test",
+          "result"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "from_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "to_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "explicit",
+              "inferred"
+            ]
+          },
+          "support_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0
+          },
+          "limits": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "from_id",
+          "to_id",
+          "kind",
+          "support_ids",
+          "limits"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    },
+    "contradiction_pass": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "claim_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "queries": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1
+          },
+          "falsifier": {
+            "type": "string",
+            "minLength": 1
+          },
+          "outcome": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "claim_id",
+          "date",
+          "queries",
+          "falsifier",
+          "outcome"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "revision_log": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "record_version": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "change": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "date",
+          "record_version",
+          "change"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "editorial_gate": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": [
+            "draft",
+            "self-checked",
+            "independently-checked",
+            "reply-pending",
+            "reply-closed",
+            "approved",
+            "published"
+          ]
+        },
+        "approver": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "independent_check": {
+          "type": "string",
+          "minLength": 1
+        },
+        "right_of_reply": {
+          "type": "string",
+          "minLength": 1
+        },
+        "harm": {
+          "type": "string",
+          "minLength": 1
+        },
+        "conflicts": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "status",
+        "approver",
+        "independent_check",
+        "right_of_reply",
+        "harm",
+        "conflicts"
+      ],
+      "additionalProperties": false
+    },
+    "source_sensitivity": {
+      "type": "object",
+      "properties": {
+        "publication_safe": {
+          "type": "boolean"
+        },
+        "redactions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "publication_safe",
+        "redactions"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "investigation_id",
+    "record_version",
+    "snapshot_hash",
+    "subject",
+    "scope",
+    "time_window",
+    "captured_at",
+    "assessed_at",
+    "tier",
+    "synthetic",
+    "provenance",
+    "claims",
+    "evidence",
+    "assessments",
+    "battery",
+    "relations",
+    "limitations",
+    "contradiction_pass",
+    "revision_log",
+    "editorial_gate",
+    "source_sensitivity"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Claim Checker Ledger 1.1",
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "editorial_gate": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "approved",
+                  "published"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "tier": {
+            "const": "full"
+          },
+          "editorial_gate": {
+            "properties": {
+              "approver": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "source_sensitivity": {
+            "properties": {
+              "publication_safe": {
+                "const": true
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

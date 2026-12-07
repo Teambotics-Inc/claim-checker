@@ -1,0 +1,198 @@
+{
+  "investigation_id": "synthetic-acme-2026",
+  "record_version": 2,
+  "subject": "Fictional Acme",
+  "scope": "Count of January permits only",
+  "time_window": "January 2026",
+  "captured_at": "2026-12-06",
+  "assessed_at": "2026-12-07",
+  "tier": "full",
+  "synthetic": true,
+  "provenance": {
+    "method_version": "1.1",
+    "method_commit": "0000000000000000000000000000000000000000",
+    "producer": "Hand-authored fixture",
+    "label": "Synthetic example, not a desk finding. Zero commit is a fixture sentinel."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Acme received 48 permits in January 2026.",
+      "claimant": "Fictional Acme",
+      "published_at": "2026-02-01",
+      "url": "https://example.invalid/E1",
+      "archive_url": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "url": "https://example.invalid/E1",
+      "date_read": "2026-12-07",
+      "locator": "Release paragraph 2",
+      "source_type": "primary",
+      "independence_group": "acme-release",
+      "interest": "Claimant",
+      "access_limits": "Synthetic record; reserved URL",
+      "support": "States 48 January permits."
+    },
+    {
+      "id": "E2",
+      "url": "https://example.invalid/E2",
+      "date_read": "2026-12-07",
+      "locator": "Article paragraph 3",
+      "source_type": "derivative",
+      "independence_group": "acme-release",
+      "interest": "None stated",
+      "access_limits": "Synthetic record; reserved URL",
+      "support": "Copies E1."
+    },
+    {
+      "id": "E3",
+      "url": "https://example.invalid/E3",
+      "date_read": "2026-12-07",
+      "locator": "Article opening",
+      "source_type": "derivative",
+      "independence_group": "acme-release",
+      "interest": "None stated",
+      "access_limits": "Synthetic record; reserved URL",
+      "support": "Copies E1."
+    },
+    {
+      "id": "E4",
+      "url": "https://example.invalid/E4",
+      "date_read": "2026-12-07",
+      "locator": "Final register January row",
+      "source_type": "primary",
+      "independence_group": "public-register",
+      "interest": "No claimant relationship in fixture",
+      "access_limits": "Synthetic record; reserved URL",
+      "support": "Independent register records 32 January permits."
+    },
+    {
+      "id": "E5",
+      "url": "https://example.invalid/E5",
+      "date_read": "2026-12-07",
+      "locator": "Correction dated 2026-12-07",
+      "source_type": "primary",
+      "independence_group": "acme-release",
+      "interest": "Claimant",
+      "access_limits": "Synthetic record; reserved URL",
+      "support": "Corrects 48 to 32; not independent of E1."
+    }
+  ],
+  "assessments": [
+    {
+      "claim_id": "C1",
+      "verdict": "Contradicted",
+      "rationale": "The independently produced controlling register has 32, not 48; the later claimant correction agrees. The register is the only independent group and directly measures the same month.",
+      "supporting_ids": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "contrary_ids": [
+        "E4",
+        "E5"
+      ],
+      "open_questions": [
+        "Was a different register used?",
+        "Did the derivative copies carry the correction?"
+      ]
+    }
+  ],
+  "battery": [
+    {
+      "test": "Counter",
+      "result": "48 versus 32"
+    },
+    {
+      "test": "Drift",
+      "result": "48 corrected to 32"
+    },
+    {
+      "test": "Insider testimonial",
+      "result": "N/A \u2014 no testimonials"
+    },
+    {
+      "test": "Engagement",
+      "result": "N/A \u2014 no engagement claim"
+    },
+    {
+      "test": "Outcomes",
+      "result": "N/A \u2014 no outcome claim"
+    },
+    {
+      "test": "Accountability",
+      "result": "Dated correction recorded"
+    },
+    {
+      "test": "Press laundering",
+      "result": "Three copies share an origin"
+    },
+    {
+      "test": "Harm",
+      "result": "Fictional subject; no identifying details"
+    }
+  ],
+  "relations": [
+    {
+      "from_id": "E2",
+      "to_id": "E1",
+      "kind": "explicit",
+      "support_ids": [
+        "E2"
+      ],
+      "limits": "Copies the claimant release"
+    },
+    {
+      "from_id": "E3",
+      "to_id": "E1",
+      "kind": "explicit",
+      "support_ids": [
+        "E3"
+      ],
+      "limits": "Copies the claimant release"
+    }
+  ],
+  "limitations": [
+    "Fictional sources and reserved URLs; another register was not assessed."
+  ],
+  "contradiction_pass": [
+    {
+      "claim_id": "C1",
+      "date": "2026-12-07",
+      "queries": [
+        "January permits in public register",
+        "Acme corrections to January total"
+      ],
+      "falsifier": "Controlling register with a different January count",
+      "outcome": "Register records 32; dated claimant correction agrees."
+    }
+  ],
+  "revision_log": [
+    {
+      "date": "2026-12-06",
+      "record_version": 1,
+      "change": "Captured 48; verdict not yet assessed."
+    },
+    {
+      "date": "2026-12-07",
+      "record_version": 2,
+      "change": "Appended register and dated correction; assessed as Contradicted."
+    }
+  ],
+  "editorial_gate": {
+    "status": "draft",
+    "approver": null,
+    "independent_check": "Not conducted; synthetic demonstration only.",
+    "right_of_reply": "Not sent; no real subject.",
+    "harm": "No real people or allegations.",
+    "conflicts": "No real subject or relationship."
+  },
+  "source_sensitivity": {
+    "publication_safe": true,
+    "redactions": []
+  },
+  "snapshot_hash": "3ed59ceb5fabdd37ef7a50b89e56303abda63b1a710a88789d872f50e7e29262"
+}

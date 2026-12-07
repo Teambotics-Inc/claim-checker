@@ -52,7 +52,7 @@ Related codebase: [StoryTeller](https://github.com/Teambotics-Inc/StoryTeller). 
 
 ## Public release is separate from product direction
 
-At the time of this decision, the connected GitHub repository is **private**, although older README wording says "public." Do not change visibility until a public-release review covers licensing, sensitive information, contributor safety, source protection, documentation, and a reproducible demo. Being accessible to journalists is a product requirement; releasing existing records without review is not.
+Historical record (2026-10-27; superseded at launch): at the time of this decision, the connected GitHub repository was **private**, although older README wording says "public." Do not change visibility until a public-release review covers licensing, sensitive information, contributor safety, source protection, documentation, and a reproducible demo. Being accessible to journalists is a product requirement; releasing existing records without review is not.
 
 ## Research and validation
 
