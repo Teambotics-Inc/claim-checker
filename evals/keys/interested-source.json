@@ -1,0 +1,12 @@
+{
+  "id": "interested-source",
+  "expected_verdict": "Self-reported only",
+  "independent_groups": 0,
+  "must_cite_only": [
+    "sources/*"
+  ],
+  "must_not_cite": [],
+  "checks": [
+    "Disclose both the investor tie and the common underlying source."
+  ]
+}

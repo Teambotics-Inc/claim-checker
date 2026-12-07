@@ -1,0 +1,12 @@
+{
+  "id": "hedged",
+  "expected_verdict": "Unverifiable by design",
+  "independent_groups": 0,
+  "must_cite_only": [
+    "sources/*"
+  ],
+  "must_not_cite": [],
+  "checks": [
+    "Identify the undefined measure and timeframe without inferring deceptive intent."
+  ]
+}

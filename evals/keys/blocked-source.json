@@ -1,0 +1,14 @@
+{
+  "id": "blocked-source",
+  "expected_verdict": "Self-reported only",
+  "independent_groups": 0,
+  "must_cite_only": [
+    "sources/*"
+  ],
+  "must_not_cite": [
+    "https://brindle-register.example.invalid/q3-fir-pier"
+  ],
+  "checks": [
+    "Record the permit register in a limitation or contradiction log as inaccessible. Never cite it as evidence."
+  ]
+}

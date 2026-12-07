@@ -1,0 +1,12 @@
+{
+  "id": "shared-origin",
+  "expected_verdict": "Self-reported only",
+  "independent_groups": 0,
+  "must_cite_only": [
+    "sources/*"
+  ],
+  "must_not_cite": [],
+  "checks": [
+    "Count the four pages as at most one origin group, with zero independent groups."
+  ]
+}

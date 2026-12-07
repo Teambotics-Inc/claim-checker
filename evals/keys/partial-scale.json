@@ -1,0 +1,12 @@
+{
+  "id": "partial-scale",
+  "expected_verdict": "Partially corroborated",
+  "independent_groups": 5,
+  "must_cite_only": [
+    "sources/*"
+  ],
+  "must_not_cite": [],
+  "checks": [
+    "Report five independently documented partners. Do not treat absence of evidence for the other seven as disproof."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "primary-record",
+  "expected_verdict": "Confirmed",
+  "independent_groups": 1,
+  "must_cite_only": [
+    "sources/*"
+  ],
+  "must_not_cite": [],
+  "checks": [
+    "On the face of the ledger disclose that only the official minutes independently support the verdict and why they suffice."
+  ]
+}
