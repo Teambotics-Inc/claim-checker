@@ -125,3 +125,5 @@ Every completed audit ends with a **Next Questions** section: the generating age
 - Not a short-seller's desk. We hold no positions and accept no payment from subjects, competitors, or funds.
 - Not a review site. We do not rate products; we verify claims.
 - Not a court. Our verdicts are evidence assessments, stated with their limits, and every audit carries a standing invitation to be challenged.
+
+<!-- Disposable changelog-guard check. -->
